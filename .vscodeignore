@@ -1,0 +1,6 @@
+.vscode/**
+.gitignore
+*.vsix
+**/.DS_Store
+.icon-build/**
+icon-source.svg

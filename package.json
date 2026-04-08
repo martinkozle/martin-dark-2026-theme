@@ -1,0 +1,38 @@
+{
+  "name": "martin-dark-2026",
+  "displayName": "Martin's Dark 2026 Theme",
+  "description": "Dark 2026 interface colors with Martin's colorful token palette.",
+  "version": "0.0.1",
+  "publisher": "martinkozle",
+  "icon": "icon.png",
+  "license": "Unlicense",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/martinkozle/martin-dark-2026-theme"
+  },
+  "engines": {
+    "vscode": "^1.111.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark theme",
+    "color theme",
+    "dark 2026"
+  ],
+  "galleryBanner": {
+    "color": "#121314",
+    "theme": "dark"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Martin's Dark 2026",
+        "uiTheme": "vs-dark",
+        "path": "./themes/martins-dark-2026-color-theme.json"
+      }
+    ]
+  }
+}
